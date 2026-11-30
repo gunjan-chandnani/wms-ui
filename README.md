@@ -4,8 +4,8 @@ React + TypeScript (Vite) front end for a 5×5 warehouse: live map, load/unload,
 
 | | |
 | --- | --- |
-| UI repository | <UI_REPO_URL> (this repo) |
-| API repository | <API_REPO_URL> (setup README: `README.md` there) |
+| UI repository | https://github.com/gunjan-chandnani/wms-ui (this repo) |
+| API repository | https://github.com/gunjan-chandnani/wms-api (setup README: `README.md` there) |
 | Hosted UI / API / login | <HOSTED_UI_URL> · <HOSTED_API_URL> · <HOSTED_UI_URL>/login *(fill in after deployment)* |
 | Documents | [DESIGN.md](DESIGN.md) · [AI_USAGE.md](AI_USAGE.md) |
 
