@@ -73,7 +73,9 @@ Run on my machine (Windows 11, Node 22.15, Python 3.13, API on SQLite) on 2026-1
 | Playwright end-to-end (Chromium) | `npm test` | **17/17 passed locally**, 0 failed, 0 skipped. Re-run several times on the same database; the final runs each passed 17/17. (An earlier 16-test version, before the setup page was added, also passed 16/16.) |
 | Django API tests | `python manage.py test` (in the API repo) | **11/11 passed locally** |
 
-**Hosted Playwright tests were NOT run.** The suite was executed only against the local UI and local API (SQLite). It was deliberately not pointed at the hosted deployment, because it creates and removes pallets and users, which would leave test activity in the hosted demo data. The hosted deployment was checked only with read-only requests (health check, CORS preflight, and signing in as each role in a browser) and should be checked by hand.
+**Hosted Playwright tests were NOT run.** The suite was executed only against the local UI and local API (SQLite). It was deliberately not pointed at the hosted deployment because it creates and removes pallets and users, which would leave test activity in the hosted demo data.
+
+The hosted deployment was manually verified: health check, CORS, login for all three roles, and pallet load/unload operations using the hosted PostgreSQL database.
 
 ## Known limitations
 
